@@ -114,6 +114,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [commit](./commit) - Creates smart git commits using conventional commit format with meaningful messages and emojis.
 - [create-pr](./create-pr) - Automates pull request creation with proper templates, descriptions, and labels.
+- [open-pr](https://github.com/TOMOSIA-VIETNAM/open-pr) - AI code review that posts directly to GitHub, GitLab, and Bitbucket pull requests, learns repository conventions, and applies disciplined one-commit fixes with threaded replies.
 - [pr-review](./pr-review) - Comprehensive PR reviews with detailed feedback on code quality, security, and best practices.
 - [changelog-generator](./changelog-generator) - Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into customer-friendly release notes.
 - [ship](./ship) - Complete PR workflow from commit to production. Lint, test, review, and deploy.
